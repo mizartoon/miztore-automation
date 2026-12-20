@@ -5,7 +5,7 @@
     "pullover",
     "longsleeve"
   ],
-  "rotationCursor": 3,
+  "rotationCursor": 0,
   "manifests": {
     "tshirt": [
       "tshirt/مثنوی-مولوی-دنیا-همه-هیچ.jpg",
@@ -2145,7 +2145,6 @@
       "pullover/خوشنویسی-ماه.jpg"
     ],
     "longsleeve": [
-      "longsleeve/مرا-ان-غم-دوزخ-و-حصر.jpg",
       "longsleeve/مرا-نامی-در-دو-زلف-و.jpg",
       "longsleeve/خورشیدِ-قبیله-ای.jpg",
       "longsleeve/همیشه-که-نباید-ترسید-راه-که-2.jpg",
@@ -2361,7 +2360,7 @@
       "gilding"
     ]
   },
-  "lastTheme": "dark",
+  "lastTheme": "light",
   "research": {
     "تنهایی گل و خط": {
       "found": false,
